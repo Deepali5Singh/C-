@@ -6,8 +6,11 @@ using namespace std;
 class public Student{
     public:
     string name = "Divya";
-    public static int main() {
-        cout << name;
-    }
+  
 
+}
+
+int main () {
+    student s1
+    cout << s1.name;
 }

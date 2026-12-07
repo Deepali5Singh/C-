@@ -9,6 +9,7 @@ class Father{
 
 class Son:Father {
     string name = "Akhil";
+    public:
     void show () {
         cout << name<<" "<<Surname<<endl;
     }
@@ -16,6 +17,7 @@ class Son:Father {
 
 class Son1:Father {
     string name = "Ritik";
+    public:
     void display () {
         cout << name << " "<<Surname<<endl;
     }

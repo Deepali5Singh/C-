@@ -14,6 +14,6 @@ class CompiletimePoly{
 int main () {
     CompiletimePoly obj1;
     obj1.show(14, "sneha");
-     obj1.show(14.0f, "sneha");
-      obj1.show(14.138, "sneha");
+     obj1.show(15.0f, "sneha");
+      obj1.show(19.138, "Shree");
 }
